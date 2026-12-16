@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chiroprax.github.io/chiroprax-website/sitemap.xml
